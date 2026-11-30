@@ -101,7 +101,7 @@ def run():
     traj = res["traj"]  # (steps+1, N, 3) in km
     traj_au = traj / P.AU
 
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13, 6))
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10, 4.615))
 
     # Left: Heliocentric X-Y Trajectory Dispersions
     theta_orbit = np.linspace(0, 2 * np.pi, 200)

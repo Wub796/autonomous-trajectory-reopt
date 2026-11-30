@@ -44,7 +44,7 @@ def run():
     print("Saved fit results to artifacts/degradation_fit_results.csv")
 
     # Plot
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12, 5))
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10, 4.167))
 
     # Left: wear series + fitted curve
     ax1.scatter(hours, thrust, color="crimson", zorder=5, label="Ten-point wear series (simulated)")

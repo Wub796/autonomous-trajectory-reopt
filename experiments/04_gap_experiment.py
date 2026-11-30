@@ -179,7 +179,7 @@ def run():
     # -------------------------------------------------------------------------
     # Publication Visualization (2 Panels: Boxplot + Factorial Interaction)
     # -------------------------------------------------------------------------
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13, 5.2))
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10, 4.0))
 
     box_data = [
         res_preplanned["min_dist_km"] / 1e6,
@@ -218,7 +218,7 @@ def run():
     ax2.set_xticks([10, 15, 20, 25])
     ax2.set_title("B. Factorial Interaction: Controller × Degradation")
     ax2.grid(True, linestyle=":", alpha=0.6)
-    ax2.legend(loc="upper left", fontsize=8.5)
+    ax2.legend(loc="upper left")
 
     plt.tight_layout()
     plt.savefig("artifacts/figures/gap_experiment_comparison.png", dpi=300)

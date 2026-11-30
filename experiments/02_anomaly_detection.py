@@ -101,7 +101,7 @@ def run():
                     label=f"Z-Score Alarm (h={single_alarm_z[0]:.0f})")
     ax1.set_ylabel("Thrust (mN)")
     ax1.set_title("Collective Anomaly Detection on Gradual Thruster Decay")
-    ax1.legend(loc="lower left", fontsize=8.5)
+    ax1.legend(loc="lower left")
     ax1.grid(True, linestyle=":", alpha=0.6)
 
     # Bottom: Rolling Z-Score & Collective Drift Profile
