@@ -1,0 +1,5 @@
+# PDF build artifacts (rebuild with: python3 .build_pdf/build.py)
+.build_pdf/chrome-profile/
+.build_pdf/paper_raw.pdf
+.build_pdf/paper.html
+.build_pdf/audit*.txt
